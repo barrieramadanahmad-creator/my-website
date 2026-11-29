@@ -1,0 +1,1662 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080808">
+<title>Ahmad Solace | Poet, Student & Creator</title>
+<style>
+:root{--gold:#d6ad55;--gold2:#f1d58b;--black:#080808;--panel:#141414;--muted:#b9b2a3}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at top,#201a0d 0,#080808 48%);color:#f7f2e8;font-family:Georgia,serif;line-height:1.7}
+header{padding:48px 20px 30px;text-align:center;border-bottom:1px solid #6d5425}
+.kicker{letter-spacing:.28em;color:var(--gold);font:12px Arial,sans-serif}
+h1{font-size:clamp(34px,7vw,66px);margin:10px 0;color:var(--gold2);letter-spacing:.04em}
+header p{color:var(--muted);margin:0}
+nav{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;padding:16px;border-bottom:1px solid #332817}
+nav a,.button{color:var(--gold2);text-decoration:none;border:1px solid #80652d;padding:9px 15px;border-radius:24px;font:13px Arial,sans-serif;background:#100e09;cursor:pointer}
+nav a:hover,.button:hover{background:#332611}
+.info-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.info-card{background:linear-gradient(145deg,#1a1710,#101010);border:1px solid #59451f;border-radius:15px;padding:22px}
+.info-card h3{color:var(--gold2);margin:0 0 8px}
+.info-card p{color:#d6cebd;margin:0}
+.info-card a{color:var(--gold2);overflow-wrap:anywhere}
+.section-copy{max-width:780px;margin:0 auto;color:#e4dccb}
+.section-copy h3{color:var(--gold2)}
+.contact-links{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:24px}
+main{max-width:1000px;margin:auto;padding:30px 18px 70px}
+.section{display:none}.section.active{display:block}
+.intro{text-align:center;padding:30px 12px 42px}
+.name-display{display:flex;justify-content:center;align-items:center;max-width:680px;min-height:150px;margin:8px auto 30px;padding:28px 24px;border:1px solid var(--gold);border-radius:18px;background:linear-gradient(135deg,#1b160b,#090909 65%);box-shadow:0 0 28px #d6ad5530}
+.name-display span{display:block;color:var(--gold2);font-family:Arial,sans-serif;font-size:clamp(30px,7vw,58px);font-weight:800;letter-spacing:.12em;text-align:center;text-shadow:0 0 18px #d6ad5540}
+.intro h2{font-size:clamp(26px,5vw,42px);color:var(--gold2);margin:0 0 8px}
+.intro p{max-width:680px;margin:auto;color:var(--muted)}
+.poem-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.poem-card{background:linear-gradient(145deg,#1a1710,#101010);border:1px solid #59451f;border-radius:15px;padding:22px;text-align:left;cursor:pointer;color:#fff;min-height:140px;transition:.2s}
+.poem-card:hover{transform:translateY(-3px);border-color:var(--gold2);box-shadow:0 8px 28px #0008}
+.poem-card h3{color:var(--gold2);font-size:20px;margin:0 0 8px}
+.poem-card span{color:var(--muted);font:12px Arial,sans-serif;letter-spacing:.08em}
+#reader{background:#101010;border:1px solid #59451f;border-radius:16px;padding:clamp(18px,4vw,38px)}
+.reader-top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;border-bottom:1px solid #463719;padding-bottom:18px;margin-bottom:22px}
+#poemTitle{font-size:clamp(26px,5vw,40px);color:var(--gold2);margin:0}
+#poemSubtitle{color:var(--muted);margin:4px 0 0}
+#poemText{white-space:pre-wrap;overflow-wrap:anywhere;font-size:17px;line-height:1.85;color:#f4efe5}
+.signature{text-align:center;color:var(--gold);letter-spacing:.13em;font:12px Arial,sans-serif;margin:38px 0 0}
+footer{text-align:center;border-top:1px solid #49391d;padding:24px 12px;color:#a79b82;font:12px Arial,sans-serif}
+.small{color:var(--muted);font:12px Arial,sans-serif}
+@media(max-width:560px){header{padding-top:34px}#poemText{font-size:16px}.reader-top{align-items:flex-start}}
+</style>
+</head>
+<body>
+<header>
+ <div class="kicker">WORDS • PURPOSE • REFLECTION</div>
+ <h1>AHMAD SOLACE</h1>
+ <p>SOLACE THE POET — THE LYRICAL SOLDIER</p>
+</header>
+<nav aria-label="Main navigation">
+ <a href="#" onclick="showSection('home');return false">Home</a>
+ <a href="#" onclick="showSection('about');return false">About Me</a>
+ <a href="#" onclick="showSection('poetry');return false">Poetry & Spoken Word</a>
+ <a href="#" onclick="showSection('education');return false">Education</a>
+ <a href="#" onclick="showSection('vision');return false">Vision & Mission</a>
+ <a href="#" onclick="showSection('projects');return false">Projects</a>
+ <a href="#" onclick="showSection('contact');return false">Contact Me</a>
+</nav>
+<main>
+<section id="home" class="section active">
+ <div class="intro">
+  <div class="kicker">WELCOME TO MY WORLD OF WORDS</div>
+  <div class="name-display" aria-label="Ahmad Solace"><span>AHMAD SOLACE</span></div>
+  <h2>Where words carry meaning.</h2>
+  <p>A collection of spoken-word performances, reflections, questions and reminders. Explore each poem and experience it in the writer's original words.</p>
+  <p style="margin-top:24px"><button class="button" onclick="showSection('poetry')">Explore the poems</button></p>
+ </div>
+</section>
+<section id="poetry" class="section">
+ <div class="intro">
+  <div class="kicker">THE POETRY COLLECTION</div>
+  <h2>Poetry & Spoken Word</h2>
+  <p>Select any title to open its full reading page. Use “Back to collection” to choose another poem.</p>
+ </div>
+ <div class="poem-grid" id="poemGrid"></div>
+</section>
+<section id="reader" class="section" aria-live="polite">
+ <div class="reader-top">
+  <div><h2 id="poemTitle"></h2><p id="poemSubtitle"></p></div>
+  <button class="button" onclick="showSection('poetry')">← Back to collection</button>
+ </div>
+ <article id="poemText"></article>
+ <div class="signature">AHMAD SOLACE<br>SOLACE THE POET — THE LYRICAL SOLDIER</div>
+ <p style="text-align:center;margin-top:30px"><button class="button" onclick="showSection('poetry')">Back to all poems</button></p>
+</section>
+<section id="about" class="section">
+ <div class="intro">
+  <div class="kicker">ABOUT THE WRITER</div>
+  <h2>Ahmad Solace</h2>
+  <p>A student and poet who uses spoken word to explore faith, society, leadership, identity and the responsibilities we share. This collection brings together performances written to make people think, reflect and grow.</p>
+  <p style="margin-top:18px">SOLACE THE POET — THE LYRICAL SOLDIER</p>
+ </div>
+</section>
+<section id="education" class="section">
+ <div class="intro">
+  <div class="kicker">LEARNING • DISCIPLINE • DEVELOPMENT</div>
+  <h2>Education & Learning</h2>
+  <p>My academic journey, the lessons that shape me, and the future I am working towards.</p>
+ </div>
+ <div class="section-copy">
+  <div class="info-grid">
+   <article class="info-card"><h3>Secondary Education</h3><p>I have completed my secondary-school education and successfully passed the West African Senior School Certificate Examination (WASSCE).</p></article>
+   <article class="info-card"><h3>My University Ambition</h3><p>I aspire to study Civil Engineering at Fourah Bay College, University of Sierra Leone. I am preparing myself for the academic demands and responsibilities of the field.</p></article>
+   <article class="info-card"><h3>Continuous Learning</h3><p>I believe education goes beyond the classroom. I am committed to strengthening my mathematics, science, communication, and problem-solving skills through consistent learning and practice.</p></article>
+  </div>
+  <p class="small" style="text-align:center;margin-top:22px">This website shares my ambition and preparation; it does not claim that I have already enrolled at the university.</p>
+ </div>
+</section>
+<section id="vision" class="section">
+ <div class="intro">
+  <div class="kicker">PURPOSE • SERVICE • IMPACT</div>
+  <h2>My Vision & Mission</h2>
+  <p>A clear sense of purpose behind my words, learning and projects.</p>
+ </div>
+ <div class="info-grid">
+  <article class="info-card"><h3>My Vision</h3><p>To become a voice of positive influence, use knowledge and creativity to contribute to society, and play a meaningful role in building a better future for Sierra Leone and beyond.</p></article>
+  <article class="info-card"><h3>My Mission</h3><p>To keep learning, create meaningful poetry and media, encourage reflection, uphold strong values, and use my skills with responsibility, discipline and purpose.</p></article>
+  <article class="info-card"><h3>What Guides Me</h3><p>Faith, knowledge, integrity, service, perseverance and the belief that words should carry meaning and actions should reflect our values.</p></article>
+ </div>
+</section>
+<section id="projects" class="section">
+ <div class="intro">
+  <div class="kicker">CREATIVITY • MEDIA • INNOVATION</div>
+  <h2>My Projects</h2>
+  <p>Creative and learning initiatives that reflect my interests and long-term ambitions.</p>
+ </div>
+ <div class="info-grid">
+  <article class="info-card"><h3>Basamuraar Media</h3><p>A creative media initiative focused on meaningful messages, positive reminders and content that informs and inspires.</p></article>
+  <article class="info-card"><h3>Basamuraar Online TV</h3><p>A developing online media idea built around sharing useful content and positive stories.</p></article>
+  <article class="info-card"><h3>BASAMURAAR INTERNATIONAL</h3><p>An ambitious project concept exploring how technology and digital tools can connect people, ideas and professional services. It is a work in development.</p></article>
+  <article class="info-card"><h3>Poetry & Spoken Word</h3><p>My growing collection of spoken-word pieces uses language to explore faith, leadership, society, identity and personal responsibility.</p></article>
+ </div>
+</section>
+<section id="contact" class="section">
+ <div class="intro">
+  <div class="kicker">LET'S CONNECT</div>
+  <h2>Contact Me</h2>
+  <p>For genuine enquiries, creative collaborations, media opportunities and positive conversations, you can reach me through the channels below.</p>
+  <div class="contact-links">
+   <a class="button" href="https://wa.me/23233672898" target="_blank" rel="noopener noreferrer">Contact me on WhatsApp</a>
+   <a class="button" href="mailto:basamuraar4@gmail.com">Send me an Email</a>
+  </div>
+ </div>
+ <div class="info-grid">
+  <article class="info-card"><h3>Email</h3><p><a href="mailto:basamuraar4@gmail.com">basamuraar4@gmail.com</a></p></article>
+  <article class="info-card"><h3>WhatsApp / Phone</h3><p><a href="https://wa.me/23233672898" target="_blank" rel="noopener noreferrer">033672898</a></p></article>
+  <article class="info-card"><h3>Facebook</h3><p><a href="https://www.facebook.com/share/1E35rGzYrH/" target="_blank" rel="noopener noreferrer">Visit my Facebook page</a></p></article>
+  <article class="info-card"><h3>Instagram</h3><p><a href="https://www.instgram.com/@SOLA.CE2009?_r1=1&amp;_t=ZS-9Bml" target="_blank" rel="noopener noreferrer">Follow me on Instagram</a></p></article>
+  <article class="info-card"><h3>TikTok</h3><p><a href="https://www.tiktok.com/@mrsolace2009?_r=1&amp;_t=ZS-9BmbmuiiVZn" target="_blank" rel="noopener noreferrer">Watch my TikTok content</a></p></article>
+  <article class="info-card"><h3>YouTube</h3><p><a href="https://youtube.com/@ramadanahmadbarrie?si=o5PnxQExOmF41nSZ" target="_blank" rel="noopener noreferrer">Visit my YouTube channel</a></p></article>
+  <article class="info-card"><h3>WhatsApp Channel</h3><p><a href="https://whatsapp.com/channel/0029VbERAL64CrfhYGGvf941" target="_blank" rel="noopener noreferrer">Echoes of Imaan</a></p></article>
+ </div>
+</section>
+</main>
+<footer>© <span id="year"></span> AHMAD SOLACE • SOLACE THE POET — THE LYRICAL SOLDIER</footer>
+<script>
+const poems = [
+{
+title:"A Nation in the Dark",
+subtitle:"A spoken-word reflection on electricity, leadership and Sierra Leone",
+text:`Your Excellency…
+I write not in anger,
+But in truth that flickers like candlelight—
+Because even light… in this nation… must struggle to survive the night.
+We are a country rich in hope,
+But poor in power.
+Where dreams don’t die in years…
+They die by the hour.
+Sixty years of freedom, yet still we wait,
+For a switch to work…
+For a system that’s great.
+Freetown—the capital—should shine like a crown,
+But instead, every evening… the city shuts down.
+Darkness again.
+And again.
+And again.
+Like a story repeating with no honest end.
+Tell me, Sir—
+Is this the vision we were promised to see?
+A nation unplugged…
+From its own destiny?
+Because electricity is more than just light—
+It is life in our days and safety at night.
+It powers the dreams of a child who must read,
+It fuels every business, every hope, every need.
+But what do we have?
+Cold rooms warming.
+Machines left still.
+Hospitals waiting…
+On a generator’s will.
+The welder goes silent,
+The tailor delayed,
+The barber sits idle—
+No work, no pay.
+And still the people endure with grace,
+Even when darkness stares them straight in the face.
+Your Excellency…
+Leadership is not in words alone,
+It is in the problems you choose to own.
+Because soon, Sir, the chapter will close,
+And history will write what the future should know:
+Did you rise when it mattered?
+Did you act when you could?
+Did you leave Sierra Leone better than you found it… as you should?
+Because this darkness—
+It is deeper than night.
+It is lost opportunity,
+It is delayed light.
+But still… there is time.
+Time to restore, rebuild, renew.
+Time to prove leadership…
+Time to come through.
+Let the turbines turn,
+Let the system be right,
+Let Sierra Leone finally step into light.
+So that one day,
+When your name is spoken in halls of the past—
+They will say:
+“He faced the darkness…
+And he conquered it at last.”`
+},
+{
+title:"Leadership Is Not a Chair",
+subtitle:"A spoken-word reflection on responsibility, vision and service",
+text:`Leadership is not a chair.
+It is not a convoy.
+It is not sirens clearing the road.
+Leadership is responsibility.
+It is waking up knowing
+that someone’s future
+is resting in your hands.
+Sometimes I wish
+I was standing in front of the United Nations —
+where presidents are seated,
+where flags of nations are raised,
+where power gathers in one room.
+And I would say to them:
+The world does not need new leaders.
+The world needs new ideas.
+Because titles are increasing,
+but trust is decreasing.
+Positions are multiplying,
+but integrity is shrinking.
+We are not lacking leaders.
+We are lacking vision.
+We think leadership is popularity.
+We think leadership is trending.
+We think leadership is fashion, fame, and followers.
+But influence is not noise.
+And leadership is not a brand.
+Stop chasing fashion.
+Start chasing purpose.
+Stop gambling with people’s futures
+like it is a political game.
+And sometimes I wonder…
+Why do we wait until eighteen
+before we say a young person has a voice?
+Why must maturity be measured only by age,
+when responsibility can begin in the heart?
+By the time we are allowed to correct the system,
+the system may already need repair.
+Perhaps leadership should not begin
+at the ballot box alone —
+but in the classroom,
+in the masjid,
+in the home,
+in character.
+Because leadership is not about being seen.
+It is about being accountable.
+As-salāmu ‘alaykum wa rahmatullāhi wa barakātuh.
+Islam teaches us something powerful about leadership.
+Allah says in the Qur’an:
+إِنَّ ٱللَّهَ يَأْمُرُكُمْ أَن تُؤَدُّوا ٱلْأَمَٰنَٰتِ إِلَىٰٓ أَهْلِهَا
+Inna Allaha ya’murukum an tu’addul-amanati ila ahliha
+“Indeed, Allah commands you to render trusts to whom they are due.”
+— Surah An-Nisa 4:58
+Leadership in Islam is an amanah.
+A trust.
+Not a trophy.
+Not a throne.
+A trust.
+And a trust will be questioned.
+Christianity echoes the same truth.
+In the Bible, Mark 10:45:
+“For even the Son of Man did not come to be served, but to serve.”
+To serve.
+Not to dominate.
+Not to intimidate.
+But to serve.
+So today,
+in this remarkable gathering,
+at a National Qur’anic Competition,
+where hearts gather for the words of Allah,
+in a room filled with influence,
+I ask one question:
+Are we building leaders —
+or are we building repeaters?
+Because titles will fade.
+Positions will rotate.
+But deeds remain.
+Leadership is not about being important.
+It is about making others important.
+And the world does not need more leaders.
+The world needs leaders
+who think with wisdom,
+lead with justice,
+serve with humility,
+and answer to their Creator.
+Thank you.`
+},
+{
+title:"Love Yourself",
+subtitle:"A two-speaker spoken-word performance",
+text:`FIRST STANZA FIRST SPEAKER
+
+oh, hear me, hear me—
+the world twists you, stitches you,
+pulls at the edges of your skin,
+calls your dreams nonsense,
+calls your love too much or too little—
+don’t listen, don’t twitch,
+don’t fall for their twisted tongues,
+their wrong and right stitched in scars
+look, look inside
+the messy bubbles in your chest—pop!—joy
+splashes, splashes, like rain in a broken cup
+your heartbeat, a drum rolling—shattered, bright
+shattered, bright, like dawn hitting cracked glass
+like laughter bouncing on bruised walls
+like hands held tight when nobody holds
+you, yes you, you’re fire and water
+you’re chaos and calm
+you’re gashes and healing, stitches invisible
+you are your own hurricane
+your own rainbow after storm
+big dawn happiness
+like sunlight in your fists
+like thunder wrapped in soft blankets
+like love, yes, like love, yourself—first, last, forever
+so go, go scream your love in mirrors
+dance with your shadows, hug your scars
+laugh in the faces of rejection
+jump, splash, break, rebuild
+because you—you—are the only yes you need
+the only home, the only heartbeat
+the only applause in the storm
+don’t wait for their taste of your worth
+don’t beg for their spark in your fire
+you are already the whole sun
+the big dawn happiness
+the messy, the shattered, the joy, the love
+the love you always had, hiding
+inside you, alive
+waiting for you to say:
+I love myself.
+
+SECOND SECOND SPEAKER
+
+“No, no, I still believe—listen—
+love isn’t gone, it’s shattered, yes, but shimmering
+like glass catching sunrise, splintered but alive
+like a heartbeat skipping, tripping, laughing
+like fingers brushing through storms, wet, trembling,
+like tears tasting joy, like pain learning to sing
+don’t close the door, don’t fold the wings
+I see your cracks, I see your scars, your chaos
+but in every gash, in every tumble, there’s a spark
+there’s a shimmer, a flash, a wild, messy spark
+don’t tell me love is gone, don’t tell me broken means over
+because even shattered, even splashed, even twisted—
+love finds its way through your fists, your fears, your night
+and I, I still believe, I still reach, still knock, still shout—
+love, messy, jagged, alive—love, yours, ours, mine.”
+
+FIRST SPEAKER SECOND STANZA
+
+I waited—
+blue ticks blinking like tired eyes,
+typing… deleting… typing again,
+my heart buffering, loading, slow, slow
+like love on bad network.
+I tried to talk, to reach, to explain,
+but my words arrived late,
+limping, breathless, misunderstood.
+Love kept me on read,
+kept me guessing,
+kept me staring at a screen like it owed me answers.
+I knocked gently, softly,
+slow knocks, polite knocks,
+but love was busy elsewhere,
+or maybe just pretending not to hear.
+I gave patience, I gave time,
+I gave myself in lowercase letters—
+still, silence replied in capital letters.
+So don’t tell me love is easy.
+I’ve watched it crawl when I needed it to run.
+I’ve felt it lag when my chest was burning.
+I’ve spoken, waited, hoped—
+and hope replied late,
+or not at all.”
+
+SECOND SPEAKER
+
+No—listen—
+I saw the blue ticks too,
+felt the silence stretch like long roads at night,
+felt the waiting slow my bones.
+But slow doesn’t mean dead.
+Love walks sometimes,
+limps sometimes,
+arrives late with dust on its shoes
+and apologies in its pockets.
+Not every pause is rejection,
+not every silence is goodbye.
+I know the screen stayed quiet,
+I know hope held its breath too long,
+but even buffering hearts are still beating.
+Even unread messages still carry truth.
+I believe love hides when it’s scared,
+hesitates when it’s unsure,
+moves carefully so it doesn’t break you more.
+Love isn’t always loud—
+sometimes it whispers,
+sometimes it waits until you’re strong enough to hear it.
+So don’t bury it yet.
+Don’t lock the door on a slow‑arriving miracle.
+I’m standing in the cracks with faith in my hands,
+saying—
+even delayed, even damaged, even unsure…
+love is still trying.”
+
+THIRD STANZA FIRST SPEAKER
+I stood there—slow—
+mirror breathing back at me,
+my face buffering, loading, lagging.
+I asked it questions it couldn’t answer.
+Tap.
+Push.
+Crack—
+the mirror didn’t break first,
+my thoughts did.
+Crash, mash, bash—
+reflections arguing, clashing,
+me versus me,
+worth versus doubt,
+love scribbled then crossed out.
+Whoosh—
+memories rushing past like wind through ribs,
+old hopes bumping elbows,
+falling over each other,
+tripping on almosts.
+I stared too long,
+saw pieces instead of a whole,
+cells of confidence scattered—
+not gone, just misplaced,
+like courage hiding under noise.
+So don’t tell me love is clear.
+I’ve seen it blur in mirrors.
+I’ve watched it stutter in my own eyes.
+Push. Pause. Crack.
+Still standing—
+still questioning—
+still loud inside the quiet.”
+
+SECOND SPEAKER
+
+I hear you now—
+even when you pushed me away,
+even when doors said no with quiet mouths,
+even when half‑time came and courage clocked out.
+I stepped forward, you stepped back—
+boom—rejection like weather,
+pow—cold rain on hot skin,
+but listen—listen—
+storms don’t cancel the sky.
+I don’t chase refusal anymore.
+I study it.
+I turn it into rules,
+rituals,
+routes.
+Judge me if you must—
+I’ve already judged my fear
+and found it guilty of lying.
+I take the no’s,
+fold them into maps,
+systematic steps, mystical goals,
+discipline humming under chaos.
+Yes, I was refused.
+Yes, I was unheard.
+But watch—
+I’m building with calm hands now,
+alchemy in motion,
+turning pain into process,
+process into purpose.
+So hate me if you need to—
+I won’t mirror it back.
+I accept,
+I rise,
+I move forward with fire that knows where it’s going.
+Pow.
+Boom.
+Still standing.”
+
+FOURTH STANZA FIRST SPEAKER
+
+“Go, then. Walk. Leave.
+I see you turning, your back like winter wind,
+and yes—I know, love is a ghost,
+but don’t make me swallow shame for what I gave,
+all the letters unsent, all the words misread,
+all the heartbeats that exploded in silence.
+I screamed in texts, I whispered in memes,
+I cried in caps lock, I laughed in punctuation,
+pow—boom—crash—
+I burned with love you couldn’t see,
+shattered in mirrors, smashed in screens,
+all my fire, all my messy devotion—
+ignored, misread, mis‑believed, mis‑seen—
+So go.
+Walk.
+I will still stand,
+still shaking, still bleeding joy and chaos,
+still shouting in the echoes:
+love—even when it’s gone,
+love—even when it hurts,
+love—even when you can’t answer back.”
+SECOND SPEAKER
+“Alright. I see it now.
+All the words I threw like sparks—you caught the truth in them.
+This is me confessing, not to you alone,
+but to the echo I’ve been running from.
+Yes.
+It’s true.
+The love I chased like air—
+it wasn’t there the way I imagined it.
+No shape. No promise. No miracle waiting.
+I called it love,
+but it was hunger.
+I called it destiny,
+but it was hope begging to be answered.
+I mistook closeness for forever,
+silence for depth,
+waiting for meaning.
+So hear me—clear now, calm now—
+I accept it.
+Not with anger.
+Not with shame.
+But with open hands.
+If love does not exist the way I dreamed it,
+then I stop bleeding for illusions.
+I stop apologizing for my heart.
+I stop kneeling to maybe.
+This is my truth:
+I loved honestly, even if love wasn’t real.
+And that—
+that makes me real.
+So I walk forward, lighter.
+Not empty.
+Not broken.
+Just awake.”
+
+LAST STANZA BOTH SPEAKERS
+
+Our hearts are heavy—
+not just mine, not just yours—ours.
+Tears free-fall like gravity forgot mercy.
+They say you can’t escape this weight,
+but this—this is my escape.
+I scream from the same scene,
+same morning, same night,
+Monday bleeding into Sunday,
+wake up tired before the day even speaks.
+We called it love once,
+or maybe love borrowed our names and left.
+Don’t teach me easy lessons.
+Don’t hand me twisted speeches,
+twisted reaches that never touch.
+I’ve waited long—
+so long it settled in my bones,
+rattling quietly, jangling in disguise.
+The world talks in clashes and flashes,
+bashes hopes into ashes,
+sends messages dressed as noise.
+Everyone hurting, everyone pretending,
+everyone asking if they’re capable—
+capable of letting go,
+capable of opening the door
+when the lock has learned their hands.
+I’m not here to define the journey.
+Call me a dictionary pulled from a dusty library—
+still learning words for pain,
+still adding meaning as I go.
+No editor, no liberty but truth.
+What teaches me now
+is practice—
+living, failing, standing again.
+Psychological joints cracking,
+ancient wisdom half‑understood,
+some verses unclear, some deeply wise.
+This is the rule I keep:
+how you live your life
+is how your life defends you.
+And this—
+this is us reading the same truth,
+finally, together.”`
+},
+{
+title:"RECLAIMED",
+subtitle:"JUNIOR HAFIZ • SOLACE THE POET — THE LYRICAL SOLDIER",
+text:`JUNIOR HAFIZ
+
+SOLACE THE POET — THE LYRICAL SOLDIER
+
+I was caught in a cycle, a spiritual spiral,
+A prisoner of habits, a victim of trials.
+My vision was clouded, my mission was idle,
+I was feeding the darkness while starving my vital.
+
+I had time for the nonsense, no time for the prayer,
+Had a heart full of noise, but no peace anywhere.
+Had a thousand distractions, but nobody there,
+When the soul needed healing, I was unaware.
+
+WAIT!
+
+Let me get this correctly,
+My life was moving recklessly,
+My conscience speaking desperately,
+While temptation acted confidently.
+
+I was chasing satisfaction,
+Ignoring my obligation,
+Trading peace for distraction,
+Losing sight of my destination.
+
+But hold on!
+
+Who said the past is my identity?
+Who gave the darkness authority?
+Who told temptation it could own my destiny?
+I serve the One above all humanity!
+
+SHAYTAN!
+
+Don't mistake my silence for surrender,
+I know your tricks, your schemes, your agenda.
+You dress up destruction in a beautiful disguise,
+Then leave the soul surrounded by invisible lies.
+
+You offer me pleasure, but conceal the pressure,
+You promise me freedom, but steal my treasure.
+You paint every wrong with a glamorous colour,
+Then leave me with questions when the consequences uncover.
+
+But I'm changing the equation,
+Rebuilding my foundation,
+Rewriting my direction,
+Through sincere supplication!
+
+No more making excuses for the choices I defend,
+No more calling every weakness just a temporary trend.
+If I fall, I seek forgiveness; if I'm lost, I seek the way,
+I will keep returning to Allah, every night and every day.
+
+ALLAHU AKBAR!
+
+The heart needs purification,
+The soul needs restoration,
+The mind needs concentration,
+The life needs transformation.
+
+Not a performance for the public,
+Not a costume for the crowd,
+Not a temporary declaration,
+Just a promise to stand proud.
+
+I don't need to look religious just to impress society,
+I need sincere devotion beyond public visibility.
+I need my prayers consistent, my intentions in sincerity,
+My character reflecting what I claim in spirituality.
+
+So don't call me perfect,
+Call me a work in progress.
+Don't measure my tomorrow
+By the mistakes of my past.
+
+I am breaking the pattern,
+Rearranging the structure,
+Leaving behind the distraction,
+Reconnecting with my Creator.
+
+TEMPTATION, YOU'RE NOT MY DESTINATION!
+DISTRACTION, YOU'RE NOT MY FOUNDATION!
+DARKNESS, YOU'RE NOT MY IDENTIFICATION!
+ALLAH, GUIDE ME THROUGH THIS TRANSFORMATION!
+
+And if the old me comes knocking,
+Tell him the address has changed.
+The heart is under renovation,
+And the soul is rearranging.
+
+I have no trophy for repentance,
+No certificate for innocence,
+Just a servant seeking forgiveness,
+Hoping for divine acceptance.
+
+I am not here to glorify the mistakes I made,
+I'm here to show that a person can change their ways.
+The past may have a chapter, but it cannot write the end,
+Because the mercy of Allah is where I seek to mend.
+
+I AM RECLAIMING MY FOCUS!
+REBUILDING MY PURPOSE!
+REJECTING THE WHISPERS!
+RESTORING MY WORSHIP!
+
+JUNIOR HAFIZ!
+SOLACE THE POET!
+THE LYRICAL SOLDIER!
+
+And to the darkness that once occupied my mind...
+
+YOU MAY KNOW MY HISTORY,
+BUT YOU DON'T OWN MY DESTINY!
+
+I AM NOT PERFECT.
+
+I AM NOT FINISHED.
+
+I AM RECLAIMED!`
+},
+{
+title:"THE CREATION SPEAKS",
+subtitle:"A Conversation Between Existence and Its Creator's Signs • An Islamic spoken-word masterpiece",
+text:`[OPENING — Slowly. Deep voice. Look around the audience.]
+
+Before humanity learned to write,
+the universe had already published its first manuscript.
+
+Before the tongue discovered language,
+the heavens had already mastered communication.
+
+Before the eyes learned to admire beauty,
+beauty had already been distributed across creation.
+
+And somewhere between the silence of the stars
+and the thunder of the oceans,
+there is a message humanity keeps overlooking.
+
+Everything is speaking.
+
+Not necessarily through words,
+but through wonders.
+
+Not necessarily through voices,
+but through existence.
+
+And tonight, I am not here to describe the universe.
+
+I am here to ask:
+
+Have you ever listened to it?
+
+[PAUSE]
+
+Have you ever listened to the language of the skies?
+
+Have you ever wondered why darkness retreats
+whenever the sun announces its arrival?
+
+Have you ever questioned how a seed,
+buried beneath the ignorance of the soil,
+somehow understands the architecture of a forest?
+
+Who taught the roots to search beneath the earth
+while the branches negotiate with the heavens?
+
+Who gave the flower its fragrance
+when it has no hands to manufacture perfume?
+
+Who instructed the birds
+to turn the atmosphere into a cathedral of melodies?
+
+[PAUSE]
+
+Perhaps creation is not silent.
+
+Perhaps humanity is simply too distracted to listen.
+
+
+---
+
+[SECTION TWO — Build rhythm and imagery.]
+
+Look at the heavens!
+
+An endless exhibition of divine signs,
+where stars illuminate the darkness
+without demanding applause.
+
+The moon hangs like a silver manuscript
+upon the blackboard of the night.
+
+And the sun?
+
+A magnificent daily announcement,
+rising without a salary,
+illuminating without discrimination,
+giving warmth without requesting recognition.
+
+The sun does not compete with the moon.
+
+The moon does not envy the stars.
+
+The stars do not organise campaigns
+to overthrow the darkness.
+
+Everything has its place.
+Everything has its purpose.
+Everything operates within an order
+that humanity has spent centuries trying to understand.
+
+And Allah declares in the Qur'an:
+
+"Indeed, in the creation of the heavens and the earth and the alternation of the night and the day are signs for those of understanding."
+
+Surah Aal-Imran, 3:190.
+
+[PAUSE — Look upward.]
+
+What an extraordinary statement!
+
+The heavens are not merely a ceiling.
+
+The earth is not merely a platform.
+
+And time is not merely a collection of passing moments.
+
+They are signs.
+
+Signs that turn ordinary observation
+into extraordinary contemplation.
+
+
+---
+
+[SECTION THREE — Personification. Change your tone.]
+
+Let us imagine, for a moment,
+that creation could take the microphone.
+
+Let the mountains speak!
+
+They might say:
+
+"We have stood through generations of storms,
+watched kingdoms rise and civilisations fall.
+
+We have witnessed the arrogance of men
+who build monuments to their own greatness.
+
+Yet after centuries of human history,
+we remain reminders that strength is not ownership."
+
+Let the oceans speak!
+
+They might say:
+
+"I carry mysteries beneath my surface,
+I contain worlds your eyes have never explored.
+
+My waves may appear rebellious,
+my depths may appear limitless,
+but I remain within the boundaries
+established by the One who created me."
+
+And Allah says:
+
+"He released the two seas, meeting together. Between them is a barrier which they do not transgress."
+
+Surah Ar-Rahman, 55:19–20.
+
+Let the rain speak!
+
+It might say:
+
+"I descend from the heavens,
+touch the thirsty earth,
+and transform the language of dust
+into the vocabulary of gardens.
+
+I fall upon forgotten fields,
+I awaken sleeping seeds,
+I turn barren landscapes
+into green declarations of mercy."
+
+And the Qur'an reminds us in Surah Ar-Rum, 30:48,
+of Allah sending the winds, raising clouds,
+and spreading them across the sky before rain descends.
+
+Let the wind speak!
+
+It might say:
+
+"You cannot see me,
+yet you recognise my presence.
+
+You cannot hold me,
+yet you depend upon what I carry.
+
+I pass through kingdoms without a passport,
+cross borders without a visa,
+and remind humanity
+that not everything powerful must be visible."
+
+[PAUSE]
+
+And let the trees speak!
+
+They might say:
+
+"We drink from the earth,
+breathe beneath the sunlight,
+and offer shade to those
+who may never learn our names.
+
+We produce fruits without tasting them,
+provide shelter without requesting rent,
+and continue giving
+in a world increasingly obsessed with taking."
+
+[A little louder]
+
+Tell me!
+
+If the mountains can stand in humility,
+if the oceans can respect their boundaries,
+if the stars can fulfil their appointed courses,
+
+WHY HAS HUMANITY BECOME SO ARROGANT?
+
+
+---
+
+[SECTION FOUR — Philosophical examination of humanity.]
+
+Look at mankind!
+
+A creature who walks upon the earth
+as though he personally invented gravity.
+
+A temporary visitor
+behaving like a permanent owner.
+
+He measures mountains,
+calculates oceans,
+studies galaxies,
+and names distant stars.
+
+Yet sometimes forgets
+the name of the One who gave him the mind to calculate.
+
+He has discovered the language of atoms
+but struggles to understand the language of gratitude.
+
+He can manufacture artificial intelligence,
+but cannot manufacture a single natural sunrise.
+
+He can construct a thousand-storey building,
+but cannot command one cloud to release its rain.
+
+He can build an aircraft
+and negotiate with the atmosphere,
+but cannot independently create the air
+upon which every breath depends.
+
+What an interesting contradiction!
+
+The more humanity discovers,
+the more it should realise how much remains undiscovered.
+
+The more knowledge we acquire,
+the more reasons we should have to become humble.
+
+Because intelligence without humility
+is merely arrogance wearing academic clothing.
+
+And knowledge without recognition of its limits
+is a library that has forgotten its foundation.
+
+[PAUSE — Lower your voice.]
+
+Dear humanity,
+
+What exactly are you proud of?
+
+Your wealth?
+
+It cannot purchase immortality.
+
+Your strength?
+
+It cannot suspend the laws of nature.
+
+Your beauty?
+
+Time does not negotiate with appearances.
+
+Your intelligence?
+
+Even the mind that questions creation
+is itself part of creation.
+
+Remember:
+
+You were not present when the universe began.
+
+You did not negotiate the arrival of your first breath.
+
+You did not design your own eyes.
+
+You did not programme your heartbeat.
+
+And yet, sometimes,
+you walk through existence
+as though the Creator owes you an explanation
+for the privileges you have received.
+
+
+---
+
+[SECTION FIVE — The smallest creation and the greatest mysteries.]
+
+Let us travel from the infinite
+to the almost invisible.
+
+Look at the ant!
+
+A creature so small
+that a careless footstep could overlook its existence,
+yet it belongs to an organised world
+that reminds us of the complexity of life.
+
+Look at the bee!
+
+A tiny architect of agriculture,
+moving from flower to flower,
+participating in the continuation of ecosystems.
+
+Look at the human eye!
+
+A remarkable instrument of perception,
+receiving light, distinguishing colours,
+and interpreting a world
+that the mind is still learning to understand.
+
+Look at the human brain!
+
+A universe of thought
+inside a universe of stars.
+
+It remembers yesterday,
+imagines tomorrow,
+questions eternity,
+and searches for meaning
+in the very existence it inhabits.
+
+And the heart!
+
+Not merely a symbol in poetry,
+but a remarkable organ
+working continuously without applause.
+
+Every beat is a reminder
+that life is not a possession
+we can independently guarantee.
+
+[PAUSE]
+
+The Qur'an invites us to examine ourselves
+and the world around us.
+
+Allah says:
+
+"We will show them Our signs in the horizons and within themselves until it becomes clear to them that it is the truth."
+
+Surah Fussilat, 41:53.
+
+Read that again with your heart!
+
+In the horizons.
+
+And within yourselves.
+
+The evidence is not confined to distant galaxies.
+
+Sometimes the greatest invitation to reflection
+is the very body you inhabit.
+
+
+---
+
+[SECTION SIX — Spiritual climax. Start slowly, then increase intensity.]
+
+And perhaps this is where humanity must pause.
+
+Because the greatest tragedy
+is not that we live in a mysterious universe.
+
+It is that we can become so familiar with its wonders
+that we stop appreciating them.
+
+We wake up and call it normal.
+
+We see sunlight and call it ordinary.
+
+We receive rain and call it weather.
+
+We inhale oxygen and call it breathing.
+
+We witness the birth of a child
+and call it biology.
+
+But I ask:
+
+When did familiarity become permission for ingratitude?
+
+When did scientific explanation
+become an excuse for spiritual forgetfulness?
+
+Knowing how something happens
+does not mean we have answered
+every question about why it exists.
+
+Science can investigate the mechanisms of creation.
+
+But the believer also looks beyond the mechanism
+and recognises the Creator.
+
+The Qur'an tells us:
+
+"And We made from water every living thing."
+
+Surah Al-Anbiya, 21:30.
+
+What a reminder!
+
+Water, something humanity can so easily overlook,
+is connected to the very foundation of life.
+
+And when Allah asks humanity to reflect upon creation,
+He is inviting us beyond entertainment,
+beyond observation,
+beyond the superficial beauty of appearances.
+
+He is inviting us into recognition.
+
+[Build intensity.]
+
+So let the stars remind you!
+
+Let the oceans humble you!
+
+Let the mountains teach you!
+
+Let the rain awaken you!
+
+Let the birds remind you that every creature
+has its own way of glorifying its Lord.
+
+And let your own existence become
+a continuous expression of gratitude.
+
+For Allah says:
+
+"Do you not see that Allah is glorified by whoever is in the heavens and the earth, and the birds with wings spread?"
+
+Surah An-Nur, 24:41.
+
+[PAUSE — Silence for two seconds.]
+
+
+---
+
+[FINAL SECTION — Commanding, emotional, deliberate.]
+
+Now listen carefully.
+
+The universe is not your decoration.
+
+The earth is not your personal possession.
+
+The oceans are not your trophies.
+
+The mountains are not your competitors.
+
+And the heavens are not an empty ceiling
+placed above your ambitions.
+
+They are signs.
+
+Signs of power beyond your power.
+
+Wisdom beyond your wisdom.
+
+Knowledge beyond your knowledge.
+
+And greatness beyond every definition
+human language could ever construct.
+
+[Slow down.]
+
+One day, the flowers you admire
+will no longer carry today's fragrance.
+
+The rain will fall upon other generations.
+
+The stars will continue their appointed courses.
+
+And humanity will become another chapter
+in the history of those who once walked the earth.
+
+But the signs will remain.
+
+The heavens will continue to stretch above us.
+
+The oceans will continue to carry their mysteries.
+
+The mountains will continue to stand.
+
+And the universe will continue inviting humanity
+to contemplate the greatness of its Creator.
+
+[PAUSE — Look directly at the audience.]
+
+I began by asking whether you have ever listened to creation.
+
+Tonight, I leave you with another question:
+
+If everything around you reminds you of Allah,
+what exactly is distracting you from remembering Him?
+
+[LONG PAUSE]
+
+I am not asking you to worship the stars.
+
+I am asking you to recognise the One who created them.
+
+I am not asking you to bow before the mountains.
+
+I am asking you to reflect upon the One
+whose creation makes them stand.
+
+I am not asking you to glorify the oceans.
+
+I am asking you to remember the One
+who established their boundaries.
+
+Because creation is not the destination of our worship.
+
+It is among the signs that lead our hearts towards the Creator.
+
+[Build to final declaration.]
+
+And when the sun rises, remember!
+
+When the moon appears, remember!
+
+When the rain descends, remember!
+
+When the winds whisper, remember!
+
+When the flowers bloom, remember!
+
+When you breathe, remember!
+
+When you look into the mirror, remember!
+
+And when you look into the heavens,
+remember that the One who created everything
+is greater than everything you can see.
+
+[FINAL PAUSE — Deep, clear voice.]
+
+The universe is a masterpiece.
+
+Every horizon is a page.
+
+Every living thing is a sign.
+
+Every sunrise is an invitation.
+
+And every breath is another opportunity
+to recognise the greatness of Allah.
+
+I am not the author of this universe.
+
+I am merely a reader
+standing inside its pages.
+
+And the more I read,
+the more I realise...
+
+THE CREATION SPEAKS.
+
+AND ALLAH IS THE CREATOR.
+
+Alhamdulillahi Rabbil-'Alamin.
+
+[Remain silent. End.]`
+},
+{
+title:"MUSLIMS NOWADAYS",
+subtitle:"A Spoken-Word Performance by Solace",
+text:`OPENING — LET ME HEAR YOU!
+
+[WALK TO THE CENTRE. LOOK AROUND.]
+
+Ladies and gentlemen, I have a question!
+
+Are we Muslims?
+
+AUDIENCE: YES!
+
+Do we love Allah?
+
+AUDIENCE: YES!
+
+Do we love His Messenger?
+
+AUDIENCE: YES!
+
+Then why does our lifestyle sometimes tell a different story?
+
+[PAUSE.]
+
+I said something is changing!
+
+Yesterday and today!
+
+Same Qur'an! Same Qiblah! Same Deen!
+
+But tell me...
+
+WHAT HAPPENED TO OUR WAYS?
+
+VERSE 1 — SAME DEEN, DIFFERENT ACTIONS
+
+Yesterday, Fajr was a call, today it's an alarm,
+We hit the snooze button while we miss another chance.
+Yesterday, the Qur'an was the treasure of the day,
+Today, we scroll a thousand posts but let its pages stay.
+
+Yesterday, the mosque was where the brothers used to meet,
+Today, we meet online but hardly greet the ones we meet.
+Yesterday, a neighbour's pain could bring the whole street near,
+Today, we see the suffering and pretend we cannot hear.
+
+Yesterday, respect was something every child would learn,
+Today, we disrespect the ones from whom we should learn.
+Yesterday, our elders spoke, we listened with respect,
+Today, we call advice an insult and ignore what we neglect.
+
+[LOOK AT THE AUDIENCE.]
+
+Tell me, are we moving forward or losing what we had?
+
+AUDIENCE: LOSING WHAT WE HAD!
+
+[BUILD ENERGY.]
+
+Muslims nowadays, what happened to our ways?
+We carry the same religion, but our actions have changed.
+We say we love the Prophet, but our footsteps go astray,
+Muslims nowadays, Muslims nowadays, when will we find our way?
+
+Muslims nowadays, Muslims nowadays, so many words we say,
+But where is the Sunnah in the choices that we make?
+We want the gates of Jannah, but refuse to change our ways,
+Muslims nowadays, Muslims nowadays, when are we gonna wake?
+
+VERSE 2 — THE WORLD IS WATCHING!
+
+[CHANGE YOUR TONE. A LITTLE PLAYFUL.]
+
+Let's talk about fashion! Let's talk about style!
+Everybody wants attention, everybody wants a smile!
+
+But tell me, have we forgotten what respect is all about?
+When we judge another person, what is that saying about us?
+
+A hijab is not a costume, nor a reason to condemn,
+A woman has her dignity; respect belongs to them.
+Some wear it with conviction, some are finding their own way,
+But nobody has the right to shame them every day.
+
+Modesty is more than clothing, more than what the eyes can see,
+It's the way we speak and act, the person we choose to be.
+Don't preach about respect while disrespect is what you show,
+The character you carry is the beauty people know.
+
+[POINT TO YOURSELF.]
+
+Before you judge another, let your own reflection speak!
+
+[PAUSE FOR REACTION.]
+
+Muslims nowadays, what happened to our ways?
+We carry the same religion, but our actions have changed.
+We say we love the Prophet, but our footsteps go astray,
+Muslims nowadays, Muslims nowadays, when will we find our way?
+
+Muslims nowadays, Muslims nowadays, so many words we say,
+But where is the Sunnah in the choices that we make?
+We want the gates of Jannah, but refuse to change our ways,
+Muslims nowadays, Muslims nowadays, when are we gonna wake?
+
+VERSE 3 — GENERATION ONLINE!
+
+[MOVE AROUND THE STAGE. BRING ENERGY.]
+
+This generation knows the password, knows the latest trend,
+Knows who's fighting, who's dating, who's pretending to be friends.
+Knows the score, knows the dance, knows the latest celebrity,
+But ask about their purpose and they struggle to agree!
+
+One hour on the internet? We don't even feel the time!
+Five minutes with a textbook? Suddenly, it's a crime!
+
+[PAUSE FOR LAUGHTER.]
+
+We want a big position, but we fear a little test,
+We want to wear the crown, but we don't want to do our best.
+We want the world to notice, we want everybody's praise,
+But building up our character? We keep delaying days.
+
+Young people, listen! Your future is not a game,
+Don't trade your life's direction for a temporary name.
+Let knowledge be your weapon, let good character lead,
+Let faith become the reason behind every good deed!
+
+[RAISE YOUR HAND.]
+
+Young people, are we ready?
+
+AUDIENCE: YES!
+
+Ready to learn?
+
+AUDIENCE: YES!
+
+Ready to grow?
+
+AUDIENCE: YES!
+
+Then let the whole world know!
+
+[CHORUS — CLAP ALONG.]
+
+Muslims nowadays, what happened to our ways?
+We carry the same religion, but our actions have changed.
+We say we love the Prophet, but our footsteps go astray,
+Muslims nowadays, Muslims nowadays, when will we find our way?
+
+Muslims nowadays, Muslims nowadays, so many words we say,
+But where is the Sunnah in the choices that we make?
+We want the gates of Jannah, but refuse to change our ways,
+Muslims nowadays, Muslims nowadays, when are we gonna wake?
+
+VERSE 4 — SOCIAL MEDIA MUSLIMS!
+
+[SPEAK QUICKLY, WITH A PLAYFUL EDGE.]
+
+We post a beautiful quote, everybody hits like,
+We write about forgiveness, but still hold on to spite.
+We share a post on kindness, then insult somebody's name,
+We tell the world to change, but we never do the same!
+
+Our captions look religious, our profile pictures glow,
+But what happens to our character when nobody can know?
+
+A thousand likes on Friday, but no kindness on Monday,
+We share a verse at midnight, then forget it by the day!
+
+[PAUSE. BECOME SERIOUS.]
+
+A good Muslim is not measured by a post upon a screen,
+It's the truth inside your actions and the kindness in between.
+
+If you promise, keep your promise.
+If you speak, then speak what's true.
+If somebody needs your kindness, let that kindness come from you.
+
+[ASK THE AUDIENCE.]
+
+Is it enough to post about goodness?
+
+AUDIENCE: NO!
+
+Then let's practise what we post!
+
+[CHORUS.]
+
+Muslims nowadays, what happened to our ways?
+We carry the same religion, but our actions have changed.
+We say we love the Prophet, but our footsteps go astray,
+Muslims nowadays, Muslims nowadays, when will we find our way?
+
+Muslims nowadays, Muslims nowadays, so many words we say,
+But where is the Sunnah in the choices that we make?
+We want the gates of Jannah, but refuse to change our ways,
+Muslims nowadays, Muslims nowadays, when are we gonna wake?
+
+VERSE 5 — WE SAY WE LOVE THE PROPHET!
+
+[SLOW DOWN. LET EVERY WORD LAND.]
+
+We say we love Muhammad, the Messenger of light,
+But do we follow his example when nobody's in sight?
+
+He taught us truth and mercy, compassion and care,
+To help the ones in need and give the poor a share.
+
+He showed us how to forgive, how to be humble and kind,
+But sometimes we forget those lessons when we speak our mind.
+
+We say we love the Prophet, let our character agree,
+Let our actions tell the story of the people we should be.
+
+Don't let it be a slogan, don't let it be a show,
+Let the love we carry in our hearts be the love our actions show.
+
+[PAUSE.]
+
+If we love the Prophet, what should our actions do?
+
+AUDIENCE: SHOW IT!
+
+Then show it in our kindness, in the things we say and do!
+
+[CHORUS.]
+
+Muslims nowadays, what happened to our ways?
+We carry the same religion, but our actions have changed.
+We say we love the Prophet, but our footsteps go astray,
+Muslims nowadays, Muslims nowadays, when will we find our way?
+
+Muslims nowadays, Muslims nowadays, so many words we say,
+But where is the Sunnah in the choices that we make?
+We want the gates of Jannah, but refuse to change our ways,
+Muslims nowadays, Muslims nowadays, when are we gonna wake?
+
+VERSE 6 — THE MIRROR!
+
+[WALK SLOWLY TO THE FRONT.]
+
+Now before you point at somebody, look inside your heart,
+Because every great correction has to find its place to start.
+
+Do I pray when no one's watching?
+Do I speak the truth each day?
+Do I help the one who's struggling, or simply walk away?
+
+Do I honour my parents?
+Do I forgive when I can?
+Do I practise what I preach?
+Am I becoming a better human?
+
+[PAUSE. LOOK DOWN, THEN UP.]
+
+I'm not standing here to say that I am better than you,
+I'm standing here because I've got some changing left to do.
+
+This message is for me, this message is for you,
+We all have room to grow, and there's work for us to do.
+
+FINAL CHORUS — LET EVERYBODY JOIN!
+
+[CLAP TWICE. RAISE YOUR HAND.]
+
+When I say MUSLIMS NOWADAYS, you say WHAT HAPPENED TO OUR WAYS!
+
+PERFORMER: MUSLIMS NOWADAYS!
+
+AUDIENCE: WHAT HAPPENED TO OUR WAYS!
+
+PERFORMER: MUSLIMS NOWADAYS!
+
+AUDIENCE: WHAT HAPPENED TO OUR WAYS!
+
+[DELIVER THE CHORUS WITH FULL ENERGY.]
+
+Muslims nowadays, what happened to our ways?
+We carry the same religion, but our actions have changed.
+We say we love the Prophet, but our footsteps go astray,
+Muslims nowadays, Muslims nowadays, when will we find our way?
+
+Muslims nowadays, Muslims nowadays, so many words we say,
+But where is the Sunnah in the choices that we make?
+We want the gates of Jannah, but refuse to change our ways,
+Muslims nowadays, Muslims nowadays, WHEN ARE WE GONNA WAKE?
+
+CLOSING — THE LAST WORD
+
+[SILENCE. SPEAK SLOWLY.]
+
+Yesterday is gone.
+Tomorrow is unknown.
+But today is a chance
+To make our faith be shown.
+
+Don't wait for your brother.
+Don't wait for your friend.
+Let the change start with you,
+Let the change never end.
+
+I came with a question.
+I leave you with a choice.
+
+[LOOK STRAIGHT AT THE AUDIENCE.]
+
+Will we only talk about Islam...
+
+Or will we let our lives become its beautiful voice?
+
+[PAUSE.]
+
+May Allah guide us, forgive us, and make our actions better than our words.
+
+ASSALAMU ALAIKUM WARAHMATULLAHI WABARAKATUH!`
+}
+];
+
+const grid=document.getElementById("poemGrid");
+function showSection(id){
+ document.querySelectorAll(".section").forEach(s=>s.classList.remove("active"));
+ document.getElementById(id).classList.add("active");
+ window.scrollTo({top:0,behavior:"smooth"});
+}
+poems.forEach((poem,index)=>{
+ const card=document.createElement("button");
+ card.className="poem-card";
+ card.type="button";
+ card.innerHTML=`<h3>${poem.title}</h3><span>OPEN POEM ${String(index+1).padStart(2,"0")} →</span>`;
+ card.addEventListener("click",()=>{
+  document.getElementById("poemTitle").textContent=poem.title;
+  document.getElementById("poemSubtitle").textContent=poem.subtitle;
+  document.getElementById("poemText").textContent=poem.text;
+  showSection("reader");
+ });
+ grid.appendChild(card);
+});
+document.getElementById("year").textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
